@@ -1,0 +1,14 @@
+command_id: 700.708.2210CD
+test_cases:
+- expected_values:
+    UX_LFPS: 343.55
+  response: 708056210CD8D6B
+- expected_values:
+    UX_LFPS: 383.95
+  response: 708056210CD8EFF
+- expected_values:
+    UX_LFPS: 410.05
+  response: 708056210CD9004
+- expected_values:
+    UX_LFPS: 552.35
+  response: 708056210CD9593

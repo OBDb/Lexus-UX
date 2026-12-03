@@ -5,6 +5,10 @@ test_cases:
     UX_HVBAT_SOC_MIN: 27
   response: 7DA0662106C363936
 - expected_values:
+    UX_HVBAT_SOC_MAX: 37.5
+    UX_HVBAT_SOC_MIN: 37.5
+  response: 7DA0662106C4B4B4B
+- expected_values:
     UX_HVBAT_SOC_MAX: 80
     UX_HVBAT_SOC_MIN: 40.5
   response: 7DA0662106C70A051

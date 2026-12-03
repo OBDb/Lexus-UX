@@ -1,8 +1,8 @@
 command_id: 700.708.2210CD
 test_cases:
 - expected_values:
-    UX_LFPS: 20.85
-  response: 708056210CD80D0
+    UX_LFPS: -6.75
+  response: 708056210CD7FBC
 - expected_values:
     UX_LFPS: 281.65
   response: 708056210CD8B00
@@ -10,5 +10,5 @@ test_cases:
     UX_LFPS: 383.95
   response: 708056210CD8EFF
 - expected_values:
-    UX_LFPS: 651.45
-  response: 708056210CD9972
+    UX_LFPS: 640.45
+  response: 708056210CD9904

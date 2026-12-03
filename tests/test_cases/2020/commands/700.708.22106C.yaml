@@ -1,0 +1,14 @@
+command_id: 700.708.22106C
+test_cases:
+- expected_values:
+    UX_DIST_SINCE_BAT_DISC: 8649
+  response: 7080562106C21C9
+- expected_values:
+    UX_DIST_SINCE_BAT_DISC: 8712
+  response: 7080562106C2208
+- expected_values:
+    UX_DIST_SINCE_BAT_DISC: 8713
+  response: 7080562106C2209
+- expected_values:
+    UX_DIST_SINCE_BAT_DISC: 8714
+  response: 7080562106C220A

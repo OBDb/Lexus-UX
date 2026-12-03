@@ -1,0 +1,32 @@
+command_id: 7B0.7B8.2103
+test_cases:
+- expected_values:
+    UX_TIRE_FL_SPD: 0
+    UX_TIRE_FR_SPD: 0
+    UX_TIRE_RL_SPD: 0
+    UX_TIRE_RR_SPD: 0
+  response: 7B806610300000000
+- expected_values:
+    UX_TIRE_FL_SPD: 1.28
+    UX_TIRE_FR_SPD: 1.28
+    UX_TIRE_RL_SPD: 0
+    UX_TIRE_RR_SPD: 1.28
+  response: 7B806610301010100
+- expected_values:
+    UX_TIRE_FL_SPD: 1.28
+    UX_TIRE_FR_SPD: 1.28
+    UX_TIRE_RL_SPD: 1.28
+    UX_TIRE_RR_SPD: 1.28
+  response: 7B806610301010101
+- expected_values:
+    UX_TIRE_FL_SPD: 21.76
+    UX_TIRE_FR_SPD: 21.76
+    UX_TIRE_RL_SPD: 21.76
+    UX_TIRE_RR_SPD: 21.76
+  response: 7B806610311111111
+- expected_values:
+    UX_TIRE_FL_SPD: 34.56
+    UX_TIRE_FR_SPD: 34.56
+    UX_TIRE_RL_SPD: 34.56
+    UX_TIRE_RR_SPD: 34.56
+  response: 7B80661031B1B1B1B

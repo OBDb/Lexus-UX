@@ -1,0 +1,17 @@
+command_id: 7D2.7DA.2215F7
+test_cases:
+- expected_values:
+    UX_12V_C: 10.24256
+  response: 7DA056215F78A7D
+- expected_values:
+    UX_12V_C: 11.55482
+  response: 7DA056215F78BD5
+- expected_values:
+    UX_12V_C: 13.59568
+  response: 7DA056215F78DEC
+- expected_values:
+    UX_12V_C: 14.85453
+  response: 7DA056215F78F36
+- expected_values:
+    UX_12V_C: 16.39186
+  response: 7DA056215F790C9

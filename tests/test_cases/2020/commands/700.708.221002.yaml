@@ -1,0 +1,26 @@
+command_id: 700.708.221002
+test_cases:
+- expected_values:
+    UX_12V_V_700: 14.37985
+  response: '708056210022E04'
+- expected_values:
+    UX_12V_V_700: 14.38961
+  response: 708056210022E0C
+- expected_values:
+    UX_12V_V_700: 14.39449
+  response: '708056210022E10'
+- expected_values:
+    UX_12V_V_700: 14.39938
+  response: '708056210022E14'
+- expected_values:
+    UX_12V_V_700: 14.40914
+  response: 708056210022E1C
+- expected_values:
+    UX_12V_V_700: 14.41403
+  response: '708056210022E20'
+- expected_values:
+    UX_12V_V_700: 14.41891
+  response: '708056210022E24'
+- expected_values:
+    UX_12V_V_700: 14.45309
+  response: '708056210022E40'

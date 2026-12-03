@@ -1,0 +1,11 @@
+command_id: 700.708.221088
+test_cases:
+- expected_values:
+    UX_EXHAUST_VVT_ANGLE_B1: 0
+  response: '708056210880000'
+- expected_values:
+    UX_EXHAUST_VVT_ANGLE_B1: 21.23724
+  response: 70805621088087F
+- expected_values:
+    UX_EXHAUST_VVT_ANGLE_B1: 24.65473
+  response: 7080562108809DD

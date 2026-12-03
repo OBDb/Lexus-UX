@@ -1,0 +1,14 @@
+command_id: 7D2.7DA.221040
+test_cases:
+- expected_values:
+    UX_TRANSAXLE_OIL_T: 28
+  response: 7DA06621040C51044
+- expected_values:
+    UX_TRANSAXLE_OIL_T: 27
+  response: 7DA06621040C5D043
+- expected_values:
+    UX_TRANSAXLE_OIL_T: 26
+  response: 7DA06621040C67042
+- expected_values:
+    UX_TRANSAXLE_OIL_T: 26
+  response: 7DA06621040C6A042

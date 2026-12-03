@@ -7,5 +7,5 @@ test_cases:
     UX_AAT: -8
   response: 7DA04621F4620
 - expected_values:
-    UX_AAT: 24
-  response: 7DA04621F4640
+    UX_AAT: 35
+  response: 7DA04621F464B

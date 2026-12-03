@@ -1,0 +1,10 @@
+command_id: 700.708.22105C
+test_cases:
+- expected_values:
+    UX_KNOCK_CORRECT_LEARNED_VALUE: 19.6875
+    UX_KNOCK_FEEDBACK_VALUE: -3
+  response: 7080762105C82767FA0
+- expected_values:
+    UX_KNOCK_CORRECT_LEARNED_VALUE: 21
+    UX_KNOCK_FEEDBACK_VALUE: -3
+  response: 7080762105C82A07FA0

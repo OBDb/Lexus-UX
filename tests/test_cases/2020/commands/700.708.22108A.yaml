@@ -1,0 +1,14 @@
+command_id: 700.708.22108A
+test_cases:
+- expected_values:
+    UX_VVT_IE_DUTY_RATIO_BANK_1: -3.38479
+  response: 7080562108A7DDD
+- expected_values:
+    UX_VVT_IE_DUTY_RATIO_BANK_1: -0.04695
+  response: 7080562108A8000
+- expected_values:
+    UX_VVT_IE_DUTY_RATIO_BANK_1: 17.14872
+  response: 7080562108A8B02
+- expected_values:
+    UX_VVT_IE_DUTY_RATIO_BANK_1: 20.35231
+  response: 7080562108A8D0F

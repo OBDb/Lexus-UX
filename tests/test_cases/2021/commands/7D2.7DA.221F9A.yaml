@@ -1,0 +1,8 @@
+command_id: 7D2.7DA.221F9A
+test_cases:
+- expected_values:
+    UX_HVBAT_C: 2.9
+    UX_HVBAT_V: 230
+  response: |-
+    7DA1009621F9A0E0039
+    7DA2180001D00000000

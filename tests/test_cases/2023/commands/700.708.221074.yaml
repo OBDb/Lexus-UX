@@ -7,5 +7,5 @@ test_cases:
     UX_EOP: 39.92188
   response: 7080562107401FF
 - expected_values:
-    UX_EOP: 624.0625
-  response: 708056210741F34
+    UX_EOP: 623.04688
+  response: 708056210741F27

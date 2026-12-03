@@ -1,0 +1,14 @@
+command_id: 700.708.221F3C
+test_cases:
+- expected_values:
+    UX_CAT_T_11: 22
+  response: 70805621F3C026C
+- expected_values:
+    UX_CAT_T_11: 497.5
+  response: 70805621F3C14FF
+- expected_values:
+    UX_CAT_T_11: 523.2
+  response: 70805621F3C1600
+- expected_values:
+    UX_CAT_T_11: 602.8
+  response: 70805621F3C191C

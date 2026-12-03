@@ -4,11 +4,11 @@ test_cases:
     UX_12V_C: -37.41449
   response: 7DA056215F759B0
 - expected_values:
-    UX_12V_C: -2.9296
-  response: 7DA056215F77D00
+    UX_12V_C: -14.64836
+  response: 7DA056215F77100
 - expected_values:
-    UX_12V_C: -0.98029
-  response: 7DA056215F77EFF
+    UX_12V_C: -1.95685
+  response: 7DA056215F77DFF
 - expected_values:
     UX_12V_C: 20.38203
   response: 7DA056215F794DF

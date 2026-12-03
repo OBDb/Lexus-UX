@@ -1,0 +1,5 @@
+command_id: 7D2.7DA.221F4A
+test_cases:
+- expected_values:
+    UX_ACC_PEDAL_POS_2: 32.54902
+  response: 7DA04621F4A53

@@ -1,0 +1,8 @@
+command_id: 700.708.221089
+test_cases:
+- expected_values:
+    UX_EXHAUST_VVT_HOLD_LEARN_B1: 52.59995
+  response: 7080562108921AC
+- expected_values:
+    UX_EXHAUST_VVT_HOLD_LEARN_B1: 52.64267
+  response: 7080562108921B3

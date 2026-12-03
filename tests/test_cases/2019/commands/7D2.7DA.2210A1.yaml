@@ -1,0 +1,86 @@
+command_id: 7D2.7DA.2210A1
+test_cases:
+- expected_values:
+    UX_RPM: -222
+    UX_TQ: -27.75
+  response: |-
+    7DA100C6210A17F227F
+    7DA212603007F220400
+- expected_values:
+    UX_RPM: -39
+    UX_TQ: -41.375
+  response: |-
+    7DA100C6210A17FD97E
+    7DA21C801007EB50400
+- expected_values:
+    UX_RPM: -3
+    UX_TQ: 10.125
+  response: |-
+    7DA100C6210A17FFD80
+    7DA2150030080510400
+- expected_values:
+    UX_RPM: -2
+    UX_TQ: -0.125
+  response: |-
+    7DA100C6210A17FFE80
+    7DA210003007FFF0400
+- expected_values:
+    UX_RPM: -2
+    UX_TQ: 0
+  response: |-
+    7DA100C6210A17FFE80
+    7DA2100030080000400
+- expected_values:
+    UX_RPM: -1
+    UX_TQ: -0.125
+  response: |-
+    7DA100C6210A17FFF80
+    7DA210003007FFF0400
+- expected_values:
+    UX_RPM: 0
+    UX_TQ: -8.75
+  response: |-
+    7DA100C6210A180007F
+    7DA21BB03007FBA0400
+- expected_values:
+    UX_RPM: 0
+    UX_TQ: 0
+  response: |-
+    7DA100C6210A1800080
+    7DA2100030080000000
+- expected_values:
+    UX_RPM: 3
+    UX_TQ: 30.375
+  response: |-
+    7DA100C6210A1800380
+    7DA21F8010080F30400
+- expected_values:
+    UX_RPM: 838
+    UX_TQ: 3.25
+  response: |-
+    7DA100C6210A1834680
+    7DA211F0300801A0400
+- expected_values:
+    UX_RPM: 1724
+    UX_TQ: -66.125
+  response: |-
+    7DA100C6210A186BC7D
+    7DA21D803007DEF0400
+- expected_values:
+    UX_RPM: 3280
+    UX_TQ: 108.625
+  response: |-
+    7DA100C6210A18CD083
+    7DA2164030083650400
+- expected_values:
+    UX_RPM: 3814
+    UX_TQ: 27.75
+  response: |-
+    7DA100C6210A18EE680
+    7DA21E4030280DE0400
+- expected_values:
+    UX_RPM: 6658
+    UX_TQ: -2.375
+  response: |-
+    7DA100C6210A19A027F
+    7DA21ED03027FED0400

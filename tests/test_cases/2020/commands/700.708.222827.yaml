@@ -1,0 +1,14 @@
+command_id: 700.708.222827
+test_cases:
+- expected_values:
+    UX_ELECTRIC_WATER_PUMP: 1920
+  response: '7080462282730'
+- expected_values:
+    UX_ELECTRIC_WATER_PUMP: 1960
+  response: '7080462282731'
+- expected_values:
+    UX_ELECTRIC_WATER_PUMP: 2000
+  response: '7080462282732'
+- expected_values:
+    UX_ELECTRIC_WATER_PUMP: 2560
+  response: '7080462282740'

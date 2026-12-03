@@ -1,0 +1,14 @@
+command_id: 7B0.7B8.2121
+test_cases:
+- expected_values:
+    UX_VSS_V1: 0
+  response: 7B803612100
+- expected_values:
+    UX_VSS_V1: 19.2
+  response: 7B80361210F
+- expected_values:
+    UX_VSS_V1: 21.76
+  response: 7B803612111
+- expected_values:
+    UX_VSS_V1: 42.24
+  response: 7B803612121

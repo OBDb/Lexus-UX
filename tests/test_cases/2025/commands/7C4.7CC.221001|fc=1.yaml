@@ -1,0 +1,14 @@
+command_id: 7C4.7CC.221001|fc=1
+test_cases:
+- expected_values:
+    UX_CABIN_T_V2: 16.87
+  response: 7CC056210010697
+- expected_values:
+    UX_CABIN_T_V2: 17.25
+  response: 7CC0562100106BD
+- expected_values:
+    UX_CABIN_T_V2: 17.51
+  response: 7CC0562100106D7
+- expected_values:
+    UX_CABIN_T_V2: 18
+  response: 7CC056210010708

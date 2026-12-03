@@ -1,0 +1,11 @@
+command_id: 7B0.7B8.22104C|fc=1
+test_cases:
+- expected_values:
+    UX_BRAKE_STROKE: 0
+  response: 7B80462104C00
+- expected_values:
+    UX_BRAKE_STROKE: 4
+  response: 7B80462104C04
+- expected_values:
+    UX_BRAKE_STROKE: 5
+  response: 7B80462104C05

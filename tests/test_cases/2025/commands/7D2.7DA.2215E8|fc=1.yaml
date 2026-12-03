@@ -1,0 +1,10 @@
+command_id: 7D2.7DA.2215E8|fc=1
+test_cases:
+- expected_values:
+    UX_12V_AH_IN: 3530.6
+    UX_12V_AH_OUT: 2243.6
+    UX_READY_HOURS: 41
+  response: |-
+    7DA10146215E8000089
+    7DA21EA000057A48080
+    7DA22002900000A7620

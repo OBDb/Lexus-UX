@@ -1,0 +1,14 @@
+command_id: 747.74F.221F5B
+test_cases:
+- expected_values:
+    UX_HYBRID_BAT_SOC: 66.27451
+  response: 74F04621F5BA9
+- expected_values:
+    UX_HYBRID_BAT_SOC: 67.45098
+  response: 74F04621F5BAC
+- expected_values:
+    UX_HYBRID_BAT_SOC: 69.01961
+  response: 74F04621F5BB0
+- expected_values:
+    UX_HYBRID_BAT_SOC: 70.98039
+  response: 74F04621F5BB5

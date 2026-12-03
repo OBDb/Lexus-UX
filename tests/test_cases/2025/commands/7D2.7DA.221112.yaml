@@ -1,0 +1,23 @@
+command_id: 7D2.7DA.221112
+test_cases:
+- expected_values:
+    UX_INVERTER_WATER_PMP: 47.721
+  response: 7DA056211123D15
+- expected_values:
+    UX_INVERTER_WATER_PMP: 47.7332
+  response: 7DA056211123D19
+- expected_values:
+    UX_INVERTER_WATER_PMP: 47.75457
+  response: 7DA056211123D20
+- expected_values:
+    UX_INVERTER_WATER_PMP: 47.91326
+  response: 7DA056211123D54
+- expected_values:
+    UX_INVERTER_WATER_PMP: 47.92547
+  response: 7DA056211123D58
+- expected_values:
+    UX_INVERTER_WATER_PMP: 47.95599
+  response: 7DA056211123D62
+- expected_values:
+    UX_INVERTER_WATER_PMP: 48.1513
+  response: 7DA056211123DA2

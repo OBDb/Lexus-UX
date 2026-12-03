@@ -1,0 +1,23 @@
+command_id: 7D2.7DA.22111E
+test_cases:
+- expected_values:
+    UX_DC_DC_CONV_HIGH_SIDE_V: 216.55271
+  response: 7DA0562111E06EE
+- expected_values:
+    UX_DC_DC_CONV_HIGH_SIDE_V: 225.70798
+  response: 7DA0562111E0739
+- expected_values:
+    UX_DC_DC_CONV_HIGH_SIDE_V: 226.0742
+  response: 7DA0562111E073C
+- expected_values:
+    UX_DC_DC_CONV_HIGH_SIDE_V: 228.63767
+  response: 7DA0562111E0751
+- expected_values:
+    UX_DC_DC_CONV_HIGH_SIDE_V: 228.75974
+  response: 7DA0562111E0752
+- expected_values:
+    UX_DC_DC_CONV_HIGH_SIDE_V: 230.46873
+  response: 7DA0562111E0760
+- expected_values:
+    UX_DC_DC_CONV_HIGH_SIDE_V: 233.39841
+  response: 7DA0562111E0778

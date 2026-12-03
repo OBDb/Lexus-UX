@@ -1,0 +1,17 @@
+command_id: 7D2.7DA.22111C
+test_cases:
+- expected_values:
+    UX_DC_DC_CONV_OUTPUT: 8.59375
+  response: 7DA0462111C0B
+- expected_values:
+    UX_DC_DC_CONV_OUTPUT: 10.15625
+  response: 7DA0462111C0D
+- expected_values:
+    UX_DC_DC_CONV_OUTPUT: 25
+  response: 7DA0462111C20
+- expected_values:
+    UX_DC_DC_CONV_OUTPUT: 26.5625
+  response: 7DA0462111C22
+- expected_values:
+    UX_DC_DC_CONV_OUTPUT: 28.90625
+  response: 7DA0462111C25

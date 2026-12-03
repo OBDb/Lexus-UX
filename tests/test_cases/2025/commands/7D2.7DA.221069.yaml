@@ -1,0 +1,10 @@
+command_id: 7D2.7DA.221069
+test_cases:
+- expected_values:
+    UX_MOTOR_REGENERATIVE: -221.875
+    UX_MOTOR_REGENERATIVE_BREAK: -221.875
+  response: 7DA0762106979117911
+- expected_values:
+    UX_MOTOR_REGENERATIVE: 0
+    UX_MOTOR_REGENERATIVE_BREAK: 0
+  response: 7DA0762106980008000

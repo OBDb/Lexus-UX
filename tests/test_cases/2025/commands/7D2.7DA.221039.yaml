@@ -1,0 +1,23 @@
+command_id: 7D2.7DA.221039
+test_cases:
+- expected_values:
+    UX_FRONT_REAR_MOTOR_TQ: -29.193
+  response: 7DA0762103921AE0DF7
+- expected_values:
+    UX_FRONT_REAR_MOTOR_TQ: -29.208
+  response: 7DA0762103921C30DE8
+- expected_values:
+    UX_FRONT_REAR_MOTOR_TQ: -29.178
+  response: 7DA0762103921C30E06
+- expected_values:
+    UX_FRONT_REAR_MOTOR_TQ: -29.192
+  response: 7DA0762103921D70DF8
+- expected_values:
+    UX_FRONT_REAR_MOTOR_TQ: -29.162
+  response: 7DA0762103921D70E16
+- expected_values:
+    UX_FRONT_REAR_MOTOR_TQ: -29.161
+  response: 7DA0762103921D70E17
+- expected_values:
+    UX_FRONT_REAR_MOTOR_TQ: -29.147
+  response: 7DA0762103921EC0E25

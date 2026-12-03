@@ -1,0 +1,11 @@
+command_id: 700.708.22106A
+test_cases:
+- expected_values:
+    UX_FUEL_PUMP_DUTY_RATIO: 30
+  response: 7080562106A01EC
+- expected_values:
+    UX_FUEL_PUMP_DUTY_RATIO: 201.28049
+  response: 7080562106A0CE5
+- expected_values:
+    UX_FUEL_PUMP_DUTY_RATIO: 205.97561
+  response: 7080562106A0D32

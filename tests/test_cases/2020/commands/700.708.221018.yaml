@@ -1,0 +1,14 @@
+command_id: 700.708.221018
+test_cases:
+- expected_values:
+    UX_INJECTOR_PORT: 0
+  response: '708056210180000'
+- expected_values:
+    UX_INJECTOR_PORT: 4.007
+  response: 708056210180FA7
+- expected_values:
+    UX_INJECTOR_PORT: 4.17
+  response: 70805621018104A
+- expected_values:
+    UX_INJECTOR_PORT: 5.419
+  response: 70805621018152B

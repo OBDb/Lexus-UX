@@ -1,0 +1,11 @@
+command_id: 7D2.7DA.221F46
+test_cases:
+- expected_values:
+    UX_AAT: null
+  response: 7DA04621F4600
+- expected_values:
+    UX_AAT: 5
+  response: 7DA04621F462D
+- expected_values:
+    UX_AAT: 28
+  response: 7DA04621F4644

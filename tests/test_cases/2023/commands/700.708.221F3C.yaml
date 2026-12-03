@@ -4,11 +4,11 @@ test_cases:
     UX_CAT_T_11: 24.5
   response: 70805621F3C0285
 - expected_values:
+    UX_CAT_T_11: 62.4
+  response: 70805621F3C0400
+- expected_values:
     UX_CAT_T_11: 113.5
   response: 70805621F3C05FF
-- expected_values:
-    UX_CAT_T_11: 139.2
-  response: 70805621F3C0700
 - expected_values:
     UX_CAT_T_11: 753.7
   response: 70805621F3C1F01

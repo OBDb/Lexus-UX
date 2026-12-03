@@ -1,0 +1,66 @@
+command_id: 7B0.7B8.2147
+test_cases:
+- expected_values:
+    UX_LAT_G: 0
+    UX_LNG_G: 0
+    UX_STEER_ANGLE: -2.9
+    UX_YAW_RATE: 0
+  response: |-
+    7B8100961470000807F
+    7B821E300F800000000
+- expected_values:
+    UX_LAT_G: 0
+    UX_LNG_G: -0.08
+    UX_STEER_ANGLE: -1.4
+    UX_YAW_RATE: 0
+  response: |-
+    7B81009614700FC807F
+    7B821F200FE00000000
+- expected_values:
+    UX_LAT_G: 0
+    UX_LNG_G: -0.06
+    UX_STEER_ANGLE: -8.9
+    UX_YAW_RATE: 0
+  response: |-
+    7B81009614700FD807F
+    7B821A700FC00000000
+- expected_values:
+    UX_LAT_G: 0
+    UX_LNG_G: -0.02
+    UX_STEER_ANGLE: -8.9
+    UX_YAW_RATE: 0
+  response: |-
+    7B81009614700FF807F
+    7B821A700F800000000
+- expected_values:
+    UX_LAT_G: 0.02
+    UX_LNG_G: -0.02
+    UX_STEER_ANGLE: 369
+    UX_YAW_RATE: 8
+  response: |-
+    7B81009614701FF888E
+    7B8216A00FC00000000
+- expected_values:
+    UX_LAT_G: 0.04
+    UX_LNG_G: -0.12
+    UX_STEER_ANGLE: -4.9
+    UX_YAW_RATE: -1
+  response: |-
+    7B81009614702FA7F7F
+    7B821CF00FD00000000
+- expected_values:
+    UX_LAT_G: -0.18
+    UX_LNG_G: 0.08
+    UX_STEER_ANGLE: -36.7
+    UX_YAW_RATE: -7
+  response: |-
+    7B810096147F704797E
+    7B82191000500000000
+- expected_values:
+    UX_LAT_G: -0.02
+    UX_LNG_G: 0.04
+    UX_STEER_ANGLE: 1.4
+    UX_YAW_RATE: 0
+  response: |-
+    7B810096147FF028080
+    7B8210E00F200000000

@@ -1,0 +1,32 @@
+command_id: 700.708.221062
+test_cases:
+- expected_values:
+    UX_EXHAUST_VVT_OCV_CONTROL_DUTY: 10.68132
+  response: 7080562106206D6
+- expected_values:
+    UX_EXHAUST_VVT_OCV_CONTROL_DUTY: 10.71183
+  response: 7080562106206DB
+- expected_values:
+    UX_EXHAUST_VVT_OCV_CONTROL_DUTY: 10.75456
+  response: '7080562106206E2'
+- expected_values:
+    UX_EXHAUST_VVT_OCV_CONTROL_DUTY: 10.76677
+  response: '7080562106206E4'
+- expected_values:
+    UX_EXHAUST_VVT_OCV_CONTROL_DUTY: 10.88884
+  response: 7080562106206F8
+- expected_values:
+    UX_EXHAUST_VVT_OCV_CONTROL_DUTY: 10.94377
+  response: '708056210620701'
+- expected_values:
+    UX_EXHAUST_VVT_OCV_CONTROL_DUTY: 11.00481
+  response: 70805621062070B
+- expected_values:
+    UX_EXHAUST_VVT_OCV_CONTROL_DUTY: 35.62066
+  response: 7080562106216CC
+- expected_values:
+    UX_EXHAUST_VVT_OCV_CONTROL_DUTY: 37.47616
+  response: 7080562106217FC
+- expected_values:
+    UX_EXHAUST_VVT_OCV_CONTROL_DUTY: 37.65927
+  response: 70805621062181A

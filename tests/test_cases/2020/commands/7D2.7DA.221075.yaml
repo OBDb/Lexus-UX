@@ -1,0 +1,34 @@
+command_id: 7D2.7DA.221075
+test_cases:
+- expected_values:
+    UX_FL_WHEEL_VSS: 0
+    UX_FR_WHEEL_VSS: 0
+    UX_RL_WHEEL_VSS: 0
+    UX_RR_WHEEL_VSS: 0
+  response: |-
+    7DA100B621075800080
+    7DA2100800080000000
+- expected_values:
+    UX_FL_WHEEL_VSS: 2.9
+    UX_FR_WHEEL_VSS: 2.93
+    UX_RL_WHEEL_VSS: 2.93
+    UX_RR_WHEEL_VSS: 2.93
+  response: |-
+    7DA100B621075812581
+    7DA2122812581250000
+- expected_values:
+    UX_FL_WHEEL_VSS: 12.42
+    UX_FR_WHEEL_VSS: 12.4
+    UX_RL_WHEEL_VSS: 12.47
+    UX_RR_WHEEL_VSS: 12.42
+  response: |-
+    7DA100B62107584D884
+    7DA21DA84DA84DF0000
+- expected_values:
+    UX_FL_WHEEL_VSS: 19.66
+    UX_FR_WHEEL_VSS: 18.81
+    UX_RL_WHEEL_VSS: 19.67
+    UX_RR_WHEEL_VSS: 18.85
+  response: |-
+    7DA100B621075875987
+    7DA21AE875D87AF0000

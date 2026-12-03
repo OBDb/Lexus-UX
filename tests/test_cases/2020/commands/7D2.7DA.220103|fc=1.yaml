@@ -1,0 +1,6 @@
+command_id: 7D2.7DA.220103|fc=1
+test_cases:
+- expected_values:
+    UX_ODO_V2_RAW: 75228
+    UX_ODO_V2_UNIT: MI
+  response: 7DA07620103020125DC

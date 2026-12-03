@@ -1,0 +1,16 @@
+command_id: 7B0.7B8.2146
+test_cases:
+- expected_values:
+    UX_ZP_DEC: 0
+    UX_ZP_DEC2: 0
+    UX_ZP_YAW_RATE: 0
+  response: |-
+    7B8100A614600008080
+    7B82100000002000000
+- expected_values:
+    UX_ZP_DEC: 0
+    UX_ZP_DEC2: 0
+    UX_ZP_YAW_RATE: 0
+  response: |-
+    7B8100A614600008080
+    7B8210000000B000000

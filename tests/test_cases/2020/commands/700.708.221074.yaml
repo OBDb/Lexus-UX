@@ -1,0 +1,20 @@
+command_id: 700.708.221074
+test_cases:
+- expected_values:
+    UX_EOP: 2.57812
+  response: '708056210740021'
+- expected_values:
+    UX_EOP: 3.28125
+  response: 70805621074002A
+- expected_values:
+    UX_EOP: 3.59375
+  response: 70805621074002E
+- expected_values:
+    UX_EOP: 3.98438
+  response: '708056210740033'
+- expected_values:
+    UX_EOP: 110.70312
+  response: '708056210740589'
+- expected_values:
+    UX_EOP: 112.42188
+  response: 70805621074059F

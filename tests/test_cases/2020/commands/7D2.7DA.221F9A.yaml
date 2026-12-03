@@ -1,0 +1,32 @@
+command_id: 7D2.7DA.221F9A
+test_cases:
+- expected_values:
+    UX_HVBAT_C: 3.3
+    UX_HVBAT_V: 238
+  response: |-
+    7DA1009621F9A0E003B
+    7DA2180002100000000
+- expected_values:
+    UX_HVBAT_C: 26.7
+    UX_HVBAT_V: 238
+  response: |-
+    7DA1009621F9A0E003B
+    7DA2180010B00000000
+- expected_values:
+    UX_HVBAT_C: 3.8
+    UX_HVBAT_V: 241
+  response: |-
+    7DA1009621F9A0E003C
+    7DA2140002600000000
+- expected_values:
+    UX_HVBAT_C: 1.8
+    UX_HVBAT_V: 243
+  response: |-
+    7DA1009621F9A0E003C
+    7DA21C0001200000000
+- expected_values:
+    UX_HVBAT_C: -50.4
+    UX_HVBAT_V: 268
+  response: |-
+    7DA1009621F9A0E0043
+    7DA2100FE0800000000

@@ -1,0 +1,17 @@
+command_id: 7D2.7DA.221F5B|fc=1
+test_cases:
+- expected_values:
+    UX_SOC: 48.23529
+  response: 7DA04621F5B7B
+- expected_values:
+    UX_SOC: 49.01961
+  response: 7DA04621F5B7D
+- expected_values:
+    UX_SOC: 49.41176
+  response: 7DA04621F5B7E
+- expected_values:
+    UX_SOC: 49.80392
+  response: 7DA04621F5B7F
+- expected_values:
+    UX_SOC: 50.98039
+  response: 7DA04621F5B82

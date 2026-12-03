@@ -1,0 +1,14 @@
+command_id: 7D2.7DA.2215EE
+test_cases:
+- expected_values:
+    UX_12V_V: 14.1641
+  response: 7DA056215EE2D6E
+- expected_values:
+    UX_12V_V: 14.1641
+  response: 7DA056215EE2D90
+- expected_values:
+    UX_12V_V: 14.1641
+  response: 7DA056215EE2DB4
+- expected_values:
+    UX_12V_V: 14.1641
+  response: 7DA056215EE2DC2

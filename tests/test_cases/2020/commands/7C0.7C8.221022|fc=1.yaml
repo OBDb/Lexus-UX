@@ -1,0 +1,23 @@
+command_id: 7C0.7C8.221022|fc=1
+test_cases:
+- expected_values:
+    UX_FLV: 25.61
+  response: 7C8056210220A01
+- expected_values:
+    UX_FLV: 29.36
+  response: 7C8056210220B78
+- expected_values:
+    UX_FLV: 29.59
+  response: 7C8056210220B8F
+- expected_values:
+    UX_FLV: 29.77
+  response: 7C8056210220BA1
+- expected_values:
+    UX_FLV: 30.22
+  response: 7C8056210220BCE
+- expected_values:
+    UX_FLV: 30.99
+  response: 7C8056210220C1B
+- expected_values:
+    UX_FLV: 36.27
+  response: 7C8056210220E2B

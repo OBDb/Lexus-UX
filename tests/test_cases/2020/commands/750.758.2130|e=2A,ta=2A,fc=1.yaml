@@ -1,0 +1,48 @@
+command_id: 750.758.2130|e=2A,ta=2A,fc=1
+test_cases:
+- expected_values:
+    UX_TP_RL_V1: 2.27586
+    UX_TP_RR_V1: 2.24138
+  response: |-
+    7582A100761300000A1
+    7582A219F0000000000
+- expected_values:
+    UX_TP_FL_V1: 2.32759
+    UX_TP_FR_V1: 2.32759
+    UX_TP_RL_V1: 2.34483
+    UX_TP_RR_V1: 2.31034
+  response: |-
+    7582A10076130A4A4A5
+    7582A21A30000000000
+- expected_values:
+    UX_TP_FL_V1: 2.32759
+    UX_TP_FR_V1: 2.34483
+    UX_TP_RL_V1: 2.34483
+    UX_TP_RR_V1: 2.31034
+  response: |-
+    7582A10076130A4A5A5
+    7582A21A30000000000
+- expected_values:
+    UX_TP_FL_V1: 2.34483
+    UX_TP_FR_V1: 2.34483
+    UX_TP_RL_V1: 2.34483
+    UX_TP_RR_V1: 2.31034
+  response: |-
+    7582A10076130A5A5A5
+    7582A21A30000000000
+- expected_values:
+    UX_TP_FL_V1: 2.34483
+    UX_TP_FR_V1: 2.36207
+    UX_TP_RL_V1: 2.34483
+    UX_TP_RR_V1: 2.2931
+  response: |-
+    7582A10076130A5A6A5
+    7582A21A20000000000
+- expected_values:
+    UX_TP_FL_V1: 2.36207
+    UX_TP_FR_V1: 2.36207
+    UX_TP_RL_V1: 2.34483
+    UX_TP_RR_V1: 2.31034
+  response: |-
+    7582A10076130A6A6A5
+    7582A21A30000000000

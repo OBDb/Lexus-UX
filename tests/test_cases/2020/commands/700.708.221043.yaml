@@ -1,0 +1,22 @@
+command_id: 700.708.221043
+test_cases:
+- expected_values:
+    UX_EWP_RPM: 1925
+    UX_EWP_TARGET_VSS: 1925
+  response: 708056210434D4D
+- expected_values:
+    UX_EWP_RPM: 1925
+    UX_EWP_TARGET_VSS: 1950
+  response: 708056210434E4D
+- expected_values:
+    UX_EWP_RPM: 1950
+    UX_EWP_TARGET_VSS: 1950
+  response: 708056210434E4E
+- expected_values:
+    UX_EWP_RPM: 1975
+    UX_EWP_TARGET_VSS: 1975
+  response: 708056210434F4F
+- expected_values:
+    UX_EWP_RPM: 2550
+    UX_EWP_TARGET_VSS: 2575
+  response: '708056210436766'

@@ -1,0 +1,32 @@
+command_id: 7D2.7DA.2210A1
+test_cases:
+- expected_values:
+    UX_RPM: 1
+    UX_TQ: -0.25
+  response: |-
+    7DA100C6210A1800180
+    7DA210003007FFE0400
+- expected_values:
+    UX_RPM: 1
+    UX_TQ: 0
+  response: |-
+    7DA100C6210A1800180
+    7DA2100030080000400
+- expected_values:
+    UX_RPM: 163
+    UX_TQ: 30
+  response: |-
+    7DA100C6210A180A380
+    7DA21E2030080F00400
+- expected_values:
+    UX_RPM: 1613
+    UX_TQ: -68.25
+  response: |-
+    7DA100C6210A1864D7D
+    7DA21D703007DDE0400
+- expected_values:
+    UX_RPM: 1821
+    UX_TQ: 32.125
+  response: |-
+    7DA100C6210A1871D81
+    7DA210F030081010400

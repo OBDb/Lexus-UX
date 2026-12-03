@@ -1,0 +1,34 @@
+command_id: 7B0.7B8.2106
+test_cases:
+- expected_values:
+    UX_YAW_RATE2: -5
+    UX_YAW_RATE_7B0: -5
+  response: 7B80661067B7B7F10
+- expected_values:
+    UX_YAW_RATE2: 0
+    UX_YAW_RATE_7B0: 0
+  response: 7B806610680807FA6
+- expected_values:
+    UX_YAW_RATE2: 0
+    UX_YAW_RATE_7B0: 0
+  response: 7B806610680807FD3
+- expected_values:
+    UX_YAW_RATE2: 0
+    UX_YAW_RATE_7B0: 0
+  response: 7B806610680807FE2
+- expected_values:
+    UX_YAW_RATE2: 0
+    UX_YAW_RATE_7B0: 0
+  response: 7B806610680807FF1
+- expected_values:
+    UX_YAW_RATE2: 0
+    UX_YAW_RATE_7B0: 0
+  response: 7B80661068080800F
+- expected_values:
+    UX_YAW_RATE2: 0
+    UX_YAW_RATE_7B0: 0
+  response: 7B80661068080803C
+- expected_values:
+    UX_YAW_RATE2: 2
+    UX_YAW_RATE_7B0: 2
+  response: 7B806610682828E6A

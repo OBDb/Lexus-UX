@@ -1,0 +1,18 @@
+command_id: 7D2.7DA.220103|fc=1
+test_cases:
+- expected_values:
+    UX_ODO_V2_RAW: 43450
+    UX_ODO_V2_UNIT: KM
+  response: 7DA076201030100A9BA
+- expected_values:
+    UX_ODO_V2_RAW: 44286
+    UX_ODO_V2_UNIT: KM
+  response: 7DA076201030100ACFE
+- expected_values:
+    UX_ODO_V2_RAW: 44300
+    UX_ODO_V2_UNIT: KM
+  response: 7DA076201030100AD0C
+- expected_values:
+    UX_ODO_V2_RAW: 44615
+    UX_ODO_V2_UNIT: KM
+  response: 7DA076201030100AE47

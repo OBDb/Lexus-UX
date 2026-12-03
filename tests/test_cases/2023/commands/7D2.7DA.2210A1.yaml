@@ -31,11 +31,11 @@ test_cases:
     7DA100C6210A17E097F
     7DA219903007F8F0400
 - expected_values:
-    UX_RPM: -385
-    UX_TQ: 53.75
+    UX_RPM: -408
+    UX_TQ: -63.75
   response: |-
-    7DA100C6210A17E7F82
-    7DA210D030081AE0400
+    7DA100C6210A17E687E
+    7DA210F03007E020400
 - expected_values:
     UX_RPM: -307
     UX_TQ: 1.125

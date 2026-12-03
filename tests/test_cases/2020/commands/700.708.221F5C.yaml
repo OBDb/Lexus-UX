@@ -1,0 +1,26 @@
+command_id: 700.708.221F5C
+test_cases:
+- expected_values:
+    UX_EOT_V2: 29
+  response: 70804621F5C45
+- expected_values:
+    UX_EOT_V2: 34
+  response: 70804621F5C4A
+- expected_values:
+    UX_EOT_V2: 35
+  response: 70804621F5C4B
+- expected_values:
+    UX_EOT_V2: 37
+  response: 70804621F5C4D
+- expected_values:
+    UX_EOT_V2: 39
+  response: 70804621F5C4F
+- expected_values:
+    UX_EOT_V2: 40
+  response: 70804621F5C50
+- expected_values:
+    UX_EOT_V2: 41
+  response: 70804621F5C51
+- expected_values:
+    UX_EOT_V2: 42
+  response: 70804621F5C52

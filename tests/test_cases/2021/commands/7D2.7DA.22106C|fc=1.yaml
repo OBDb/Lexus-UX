@@ -1,0 +1,6 @@
+command_id: 7D2.7DA.22106C|fc=1
+test_cases:
+- expected_values:
+    UX_HVBAT_SOC_MAX: 47.5
+    UX_HVBAT_SOC_MIN: 46
+  response: 7DA0662106C5F5F5C

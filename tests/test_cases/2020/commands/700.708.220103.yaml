@@ -1,0 +1,6 @@
+command_id: 700.708.220103
+test_cases:
+- expected_values:
+    UX_ENG_ODO_RAW: 88461
+    UX_ENG_ODO_UNIT: MI
+  response: 708076201030201598D

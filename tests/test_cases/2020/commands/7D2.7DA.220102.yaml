@@ -1,0 +1,22 @@
+command_id: 7D2.7DA.220102
+test_cases:
+- expected_values:
+    UX_KEY_CYCLE: 11949
+  response: |-
+    7DA100A6201022EAD00
+    7DA210B78AC01000000
+- expected_values:
+    UX_KEY_CYCLE: 11949
+  response: |-
+    7DA100A6201022EAD00
+    7DA210C305101000000
+- expected_values:
+    UX_KEY_CYCLE: 11949
+  response: |-
+    7DA100A6201022EAD00
+    7DA210CA9BA01000000
+- expected_values:
+    UX_KEY_CYCLE: 11949
+  response: |-
+    7DA100A6201022EAD00
+    7DA210D243101000000

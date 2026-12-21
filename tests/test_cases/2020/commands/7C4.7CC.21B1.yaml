@@ -1,0 +1,5 @@
+command_id: 7C4.7CC.21B1
+test_cases:
+- expected_values:
+    UX_GLASS_HUMIDITY: 63.99939
+  response: 7CC0461B1A3D6

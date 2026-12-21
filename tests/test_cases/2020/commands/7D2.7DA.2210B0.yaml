@@ -1,0 +1,18 @@
+command_id: 7D2.7DA.2210B0
+test_cases:
+- expected_values:
+    UX_VH_V_AFTER_BOOSTING: 245
+    UX_VL_V_BEFORE_BOOSTING: 246
+  response: 7DA076210B001EC01EA
+- expected_values:
+    UX_VH_V_AFTER_BOOSTING: 245.5
+    UX_VL_V_BEFORE_BOOSTING: 246.5
+  response: 7DA076210B001ED01EB
+- expected_values:
+    UX_VH_V_AFTER_BOOSTING: 246
+    UX_VL_V_BEFORE_BOOSTING: 247
+  response: 7DA076210B001EE01EC
+- expected_values:
+    UX_VH_V_AFTER_BOOSTING: 247
+    UX_VL_V_BEFORE_BOOSTING: 247.5
+  response: 7DA076210B001EF01EE

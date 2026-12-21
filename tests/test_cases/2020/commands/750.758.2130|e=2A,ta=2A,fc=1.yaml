@@ -46,3 +46,11 @@ test_cases:
   response: |-
     7582A10076130A6A6A5
     7582A21A30000000000
+- expected_values:
+    UX_TP_FL_V1: 2.36207
+    UX_TP_FR_V1: 2.37931
+    UX_TP_RL_V1: 2.36207
+    UX_TP_RR_V1: 2.36207
+  response: |-
+    7582A10076130A6A7A6
+    7582A21A60000000000

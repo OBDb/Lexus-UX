@@ -1,6 +1,21 @@
 command_id: 7D2.7DA.221002
 test_cases:
 - expected_values:
+    UX_AUX_BAT_V: 14.25936
+  response: 7DA056210022DA8
+- expected_values:
+    UX_AUX_BAT_V: 14.29352
+  response: 7DA056210022DC4
+- expected_values:
+    UX_AUX_BAT_V: 14.30816
+  response: 7DA056210022DD0
+- expected_values:
+    UX_AUX_BAT_V: 14.3228
+  response: 7DA056210022DDC
+- expected_values:
+    UX_AUX_BAT_V: 14.32768
+  response: 7DA056210022DE0
+- expected_values:
     UX_AUX_BAT_V: 14.38624
   response: 7DA056210022E10
 - expected_values:

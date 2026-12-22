@@ -1,6 +1,15 @@
 command_id: 7D2.7DA.2210A4
 test_cases:
 - expected_values:
+    UX_GEN_INVERTER_T: 13
+  response: 7DA066210A4353641
+- expected_values:
+    UX_GEN_INVERTER_T: 14
+  response: 7DA066210A4363641
+- expected_values:
+    UX_GEN_INVERTER_T: 16
+  response: 7DA066210A4383641
+- expected_values:
     UX_GEN_INVERTER_T: 20
   response: 7DA066210A43C3E4A
 - expected_values:

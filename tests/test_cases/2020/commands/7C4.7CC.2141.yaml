@@ -4,3 +4,7 @@ test_cases:
     UX_AIR_MIX_SERVO_ACT_D: 180
     UX_AIR_MIX_SERVO_TARG_D: 180
   response: 7CC066141B4B40C1E
+- expected_values:
+    UX_AIR_MIX_SERVO_ACT_D: 219
+    UX_AIR_MIX_SERVO_TARG_D: 219
+  response: 7CC066141DBDB0C1E

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     UX_COMP_TGT_SPD: 0
   response: 7CC04614A0000
+- expected_values:
+    UX_COMP_TGT_SPD: 1262
+  response: 7CC04614A04EE

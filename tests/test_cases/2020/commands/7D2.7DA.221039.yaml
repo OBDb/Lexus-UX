@@ -7,5 +7,11 @@ test_cases:
     UX_FRONT_REAR_MOTOR_TQ: -29.449
   response: 7DA0762103920A40CF7
 - expected_values:
+    UX_FRONT_REAR_MOTOR_TQ: -29.07
+  response: 7DA0762103923D70E72
+- expected_values:
     UX_FRONT_REAR_MOTOR_TQ: -29.069
   response: 7DA0762103923D70E73
+- expected_values:
+    UX_FRONT_REAR_MOTOR_TQ: -29.051
+  response: 7DA0762103923D70E85

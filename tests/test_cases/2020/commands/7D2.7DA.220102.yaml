@@ -14,9 +14,19 @@ test_cases:
     UX_KEY_CYCLE: 11949
   response: |-
     7DA100A6201022EAD00
-    7DA210CA9BA01000000
-- expected_values:
-    UX_KEY_CYCLE: 11949
-  response: |-
-    7DA100A6201022EAD00
     7DA210D243101000000
+- expected_values:
+    UX_KEY_CYCLE: 11959
+  response: |-
+    7DA100A6201022EB700
+    7DA2103A9EB01000000
+- expected_values:
+    UX_KEY_CYCLE: 11959
+  response: |-
+    7DA100A6201022EB700
+    7DA2104CCED01000000
+- expected_values:
+    UX_KEY_CYCLE: 11959
+  response: |-
+    7DA100A6201022EB700
+    7DA21072E1C01000000

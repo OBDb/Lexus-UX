@@ -1,6 +1,10 @@
 command_id: 7D2.7DA.2210A7
 test_cases:
 - expected_values:
+    UX_BOOSTING_CONV_T_HI: 9
+    UX_BOOSTING_CONV_T_LO: 8
+  response: 7DA076210A731303140
+- expected_values:
     UX_BOOSTING_CONV_T_HI: 17
     UX_BOOSTING_CONV_T_LO: 16
   response: 7DA076210A73938384B

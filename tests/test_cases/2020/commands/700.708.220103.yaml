@@ -4,3 +4,11 @@ test_cases:
     UX_ENG_ODO_RAW: 88461
     UX_ENG_ODO_UNIT: MI
   response: 708076201030201598D
+- expected_values:
+    UX_ENG_ODO_RAW: 88486
+    UX_ENG_ODO_UNIT: MI
+  response: 70807620103020159A6
+- expected_values:
+    UX_ENG_ODO_RAW: 88494
+    UX_ENG_ODO_UNIT: MI
+  response: 70807620103020159AE

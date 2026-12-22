@@ -1,53 +1,29 @@
 command_id: 7D2.7DA.221F9A
 test_cases:
 - expected_values:
-    UX_HVBAT_C: 3.3
-    UX_HVBAT_V: 238
+    UX_HVBAT_C: 32.6
+    UX_HVBAT_V: 228
+  response: |-
+    7DA1009621F9A0E0039
+    7DA2100014600000000
+- expected_values:
+    UX_HVBAT_C: 3.2
+    UX_HVBAT_V: 239
   response: |-
     7DA1009621F9A0E003B
-    7DA2180002100000000
+    7DA21C0002000000000
 - expected_values:
-    UX_HVBAT_C: 26.7
-    UX_HVBAT_V: 238
-  response: |-
-    7DA1009621F9A0E003B
-    7DA2180010B00000000
-- expected_values:
-    UX_HVBAT_C: 3.8
-    UX_HVBAT_V: 241
-  response: |-
-    7DA1009621F9A0E003C
-    7DA2140002600000000
-- expected_values:
-    UX_HVBAT_C: 1.8
+    UX_HVBAT_C: -2
     UX_HVBAT_V: 243
   response: |-
     7DA1009621F9A0E003C
-    7DA21C0001200000000
+    7DA21C0FFEC00000000
 - expected_values:
     UX_HVBAT_C: 1.3
     UX_HVBAT_V: 246
   response: |-
     7DA1009621F9A0E003D
     7DA2180000D00000000
-- expected_values:
-    UX_HVBAT_C: 0.8
-    UX_HVBAT_V: 247
-  response: |-
-    7DA1009621F9A0E003D
-    7DA21C0000800000000
-- expected_values:
-    UX_HVBAT_C: 1.3
-    UX_HVBAT_V: 247
-  response: |-
-    7DA1009621F9A0E003D
-    7DA21C0000D00000000
-- expected_values:
-    UX_HVBAT_C: 0.8
-    UX_HVBAT_V: 248
-  response: |-
-    7DA1009621F9A0E003E
-    7DA2100000800000000
 - expected_values:
     UX_HVBAT_C: -50.4
     UX_HVBAT_V: 268

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     UX_ODO_1FA6: 142368.1
   response: 7DA07621FA60015B941
+- expected_values:
+    UX_ODO_1FA6: 142408
+  response: 7DA07621FA60015BAD0

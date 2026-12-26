@@ -1,6 +1,12 @@
 command_id: 7D2.7DA.221F9A
 test_cases:
 - expected_values:
+    UX_HVBAT_C: 125.7
+    UX_HVBAT_V: 191
+  response: |-
+    7DA1009621F9A0E002F
+    7DA21C004E900000000
+- expected_values:
     UX_HVBAT_C: 107.3
     UX_HVBAT_V: 192
   response: |-
@@ -12,12 +18,6 @@ test_cases:
   response: |-
     7DA1009621F9A0E0030
     7DA214004EF00000000
-- expected_values:
-    UX_HVBAT_C: 81
-    UX_HVBAT_V: 195
-  response: |-
-    7DA1009621F9A0E0030
-    7DA21C0032A00000000
 - expected_values:
     UX_HVBAT_C: 68.8
     UX_HVBAT_V: 196
